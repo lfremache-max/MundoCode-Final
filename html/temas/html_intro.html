@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MundoCODE - HTML</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../Css/style.css">
+    <link rel="stylesheet" href="../../Css/quiz_style.css">
+</head>
+<body style="background: #0b0b0e; color: white;">
+    
+    <nav style="padding: 20px; background: rgba(11,11,14,0.95);">
+        <a href="../contenidos.html" style="color: white; text-decoration: none; font-weight: bold;">
+            <i class="fas fa-arrow-left"></i> Volver a Cursos
+        </a>
+    </nav>
+
+    <div class="quiz-page-container" style="max-width: 800px; margin: 50px auto; padding: 20px;">
+        
+        <div style="text-align: center; margin-bottom: 40px;">
+            <i class="fab fa-html5" style="font-size: 4rem; color: #e34c26;"></i>
+            <h1 style="color: #e34c26;">HTML5 Expert</h1>
+            <p>La estructura fundamental de toda página web.</p>
+        </div>
+
+        <div id="quiz-container"></div>
+        <div id="quiz-result" style="display: none; margin-top: 30px;"></div>
+
+    </div>
+
+    <script src="../../js/sounds.js"></script>
+    <script src="../../js/quiz.js"></script>
+    
+    <script>
+        const preguntasHTML = [
+            { pregunta: "¿Qué significa HTML?", opciones: ["HyperText Markup Language", "Home Tool Markup Language", "Hyperlinks and Text Markup Language"], correcta: 0, explicacion: "HTML es el lenguaje de marcado estándar para documentos diseñados para ser mostrados en un navegador web." },
+            { pregunta: "¿Cuál es el elemento correcto para el encabezado más grande?", opciones: ["head", "h1", "header"], correcta: 1, explicacion: "<h1> define el encabezado más importante." },
+            { pregunta: "¿Qué etiqueta define un salto de línea?", opciones: ["br", "lb", "break"], correcta: 0, explicacion: "<br> inserta un salto de línea simple." },
+            { pregunta: "¿Cuál es el atributo para el texto alternativo en imágenes?", opciones: ["title", "alt", "src"], correcta: 1, explicacion: "El atributo 'alt' proporciona información alternativa si la imagen no se puede cargar." },
+            { pregunta: "¿Cómo se define una lista desordenada?", opciones: ["ol", "ul", "list"], correcta: 1, explicacion: "<ul> define una lista desordenada (con viñetas)." },
+            { pregunta: "¿Qué etiqueta se usa para definir un hipervínculo?", opciones: ["link", "a", "href"], correcta: 1, explicacion: "La etiqueta <a> se utiliza para definir hipervínculos." },
+            { pregunta: "¿Cuál es la estructura básica de un documento HTML5?", opciones: ["html > head > body", "head > body > html", "body > html > head"], correcta: 0, explicacion: "La estructura correcta es <html> conteniendo <head> y <body>." },
+            { pregunta: "¿Para qué sirve la etiqueta <p>?", opciones: ["Para poner negrita", "Para un párrafo", "Para pegar"], correcta: 1, explicacion: "<p> define un párrafo de texto." },
+            { pregunta: "¿Qué atributo abre un enlace en una nueva pestaña?", opciones: ["target='_blank'", "new='tab'", "window='new'"], correcta: 0, explicacion: "target='_blank' especifica que el enlace se abrirá en una nueva pestaña." },
+            { pregunta: "¿Qué etiqueta define el título de la pestaña del navegador?", opciones: ["meta", "title", "head"], correcta: 1, explicacion: "<title> establece el nombre que aparece en la pestaña del navegador." }
+        ];
+        // Cargar Quiz
+        document.addEventListener('DOMContentLoaded', () => cargarQuiz(preguntasHTML, 'html'));
+    </script>
+</body>
+</html>
